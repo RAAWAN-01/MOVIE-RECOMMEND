@@ -48,10 +48,11 @@ If you want to run this project yourself, here is how to do it:
 ###  Screenshots
 
 **Home Page**
-![Home Page](assets/IMAGES/HOME.png)
+![Home Page](assets/IMAGES/HOMEPAGE.png)
 
 **Login Page**
 ![Login Page](assets/IMAGES/LOGIN.png)
 
 **Recommendation Page**
+
 ![Recommendation Page](assets/IMAGES/RECOMMEND.png)
